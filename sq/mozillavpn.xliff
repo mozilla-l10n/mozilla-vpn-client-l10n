@@ -1519,6 +1519,15 @@ Is %@ turned on?
 Is %@ switched on?
 Is %@ connected?
 </source>
+        <target>A është %@ aktive tani?
+A është %@ e aktivizuar tani?
+A është %@ e hapur tani?
+A është %@ e lidhur tani?
+A është %@ aktive?
+A është %@ e aktivizuar?
+A është %@ e hapur?
+A është %@ e lidhur?
+</target>
         <note annotates="source" from="developer">Siri phrase variants for querying whether the VPN is active via App Intents. Each line is a separate phrase Siri will recognize. Rules:
  - Write natural, conversational phrases a user might say to Siri.
  - Do NOT translate literally — write phrases natural in your language.
@@ -1544,10 +1553,12 @@ Is %@ connected?
       </trans-unit>
       <trans-unit id="vpn.logoAccessoryWidget.description">
         <source>See current Mozilla VPN status.</source>
+        <target>Shihni gjendjen e tanishme të Mozilla VPN-së.</target>
         <note annotates="source" from="developer">More information about what the logo widget contains - which is simply current VPN status.</note>
       </trans-unit>
       <trans-unit id="vpn.logoAccessoryWidget.unauthenticatedMessage">
         <source>Turn on via app</source>
+        <target>Hapeni që nga aplikacioni</target>
         <note annotates="source" from="developer">Shown in small widgets when user is not signed in, or has removed the network extension. For the inline widget, this must be kept to 16 characters or less. If translation will be more than 16 characters, instead translate as `Open app` to keep this within available space.</note>
       </trans-unit>
       <trans-unit id="vpn.logoAccessoryWidget.vpnOff">
@@ -2177,10 +2188,12 @@ Is %@ connected?
       </trans-unit>
       <trans-unit id="vpn.serversView.unavailableCityAccessibleDescription">
         <source>This location does not support the current obfuscation method.</source>
+        <target>Kjo vendndodhje s’e mbulon metodën e tanishme të maskimit.</target>
         <note annotates="source" from="developer">Screen reader description of a city in the server list that cannot be selected because none of its servers support the selected obfuscation method.</note>
       </trans-unit>
       <trans-unit id="vpn.serversView.unavailableLocationsDescription">
         <source>No server in these countries supports the current obfuscation method.</source>
+        <target>Metodën e tanishme të maskimit s’e mbulon asnjë shërbyes në këto vende.</target>
         <note annotates="source" from="developer">Explanation shown under the "Unavailable locations" section header in the server list.</note>
       </trans-unit>
       <trans-unit id="vpn.serversView.unavailableLocationsLabel">
@@ -2290,10 +2303,12 @@ Is %@ connected?
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationLwoOverPort53Title">
         <source>LWO over port 53</source>
+        <target>LWO përmes portës 53</target>
         <note annotates="source" from="developer">LWO is an acronym, it should NOT be translated.</note>
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationLwoTitle">
         <source>LWO</source>
+        <target>LWO</target>
         <note annotates="source" from="developer">LWO is an acronym, it should NOT be translated.</note>
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationMasqueBody">
@@ -2301,6 +2316,7 @@ Is %@ connected?
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationMasqueTitle">
         <source>MASQUE</source>
+        <target>MASQUE</target>
         <note annotates="source" from="developer">MASQUE is an acronym, it should NOT be translated.</note>
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationNetworkManagerOutdated">
@@ -2319,12 +2335,14 @@ Is %@ connected?
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationSettings">
         <source>Obfuscation</source>
+        <target>Maskim</target>
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationSettingsDescription">
         <source>May help bypass network restrictions and censorship.</source>
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationSettingsEnable">
         <source>Enable Obfuscation</source>
+        <target>Aktivizo Maskim</target>
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationSettingsWarning1">
         <source>These features will not help when a specific website or app blocks content because of the VPN.</source>
@@ -2338,6 +2356,7 @@ Is %@ connected?
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationShadowsocksTitle">
         <source>Shadowsocks</source>
+        <target>Shadowsocks</target>
         <note annotates="source" from="developer">Shadowsocks is a protocol name, it should NOT be translated.</note>
       </trans-unit>
       <trans-unit id="vpn.settings.obfuscationUdpOverTcpBody">
@@ -2567,6 +2586,7 @@ Is %@ connected?
       </trans-unit>
       <trans-unit id="vpn.toggleWidget.unauthenticatedMessage">
         <source>Before using the widget, first turn on Mozilla VPN from app.</source>
+        <target>Para se të përdorni widget-in, hapni Mozilla VPN-në që nga aplikacioni.</target>
         <note annotates="source" from="developer">Text shown to users in the widget when they haven't signed in, or have removed the network extension.</note>
       </trans-unit>
       <trans-unit id="vpn.updateButton.actionNoUpdate">
